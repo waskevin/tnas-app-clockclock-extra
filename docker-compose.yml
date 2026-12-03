@@ -1,0 +1,18 @@
+services:
+  app:
+    image: argonqq/clockclock:0.8.0
+    ports:
+      - "3000"
+    volumes:
+      - clockclock-data:/app/data
+    environment:
+      PORT: "3000"
+      DB_PATH: /app/data/timetracker.db
+      SESSION_SECRET: ${SESSION_SECRET:?set_a_unique_session_secret_before_start}
+      ADMIN_USER: ${ADMIN_USER:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set_a_strong_admin_password_before_start}
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
+    restart: unless-stopped
+
+volumes:
+  clockclock-data:
