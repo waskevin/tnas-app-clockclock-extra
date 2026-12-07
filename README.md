@@ -10,3 +10,6 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - The package does not ship the upstream example password; set a new administrator password before first start
 - Real NAS evidence: `publish/extra100-clockclock-runtime-retry-20261203.json`
 - Submission status: offline_only_not_submitted
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- App IDs: `clockclock-extra-tnas`, `clockclock-extra-tnas-arm64`
+- Package version: `1.0.0`
